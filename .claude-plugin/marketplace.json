@@ -1,0 +1,28 @@
+{
+  "name": "ces-toolkit",
+  "id": "ces-toolkit",
+  "owner": {
+    "name": "ces-global"
+  },
+  "metadata": {
+    "description": "CES company Claude Code toolkit - curated skills and subagents, adapted to run standalone.",
+    "version": "0.3.0"
+  },
+  "plugins": [
+    {
+      "name": "ces-toolkit",
+      "source": "./",
+      "description": "Curated coding skills + production-grade subagents (reviewer, simplifier, debugger, brainstormer, implementer).",
+      "version": "0.3.0",
+      "author": {
+        "name": "ces-global"
+      },
+      "keywords": [
+        "skills",
+        "agents",
+        "personal-toolkit"
+      ],
+      "category": "workflow"
+    }
+  ]
+}

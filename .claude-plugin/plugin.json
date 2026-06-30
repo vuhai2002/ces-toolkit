@@ -1,0 +1,22 @@
+{
+  "name": "ces-toolkit",
+  "description": "CES company Claude Code toolkit: coding skills (React/Next performance, payments, databases, auth, frameworks) plus production-grade subagents (architect, code-reviewer, debugger, database-optimizer, appsec, MCP-builder, prompt-engineer, and more). Curated and adapted to run standalone.",
+  "version": "0.3.0",
+  "author": {
+    "name": "CES Global"
+  },
+  "homepage": "https://github.com/vuhai2002/ces-toolkit",
+  "repository": "https://github.com/vuhai2002/ces-toolkit",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "agents",
+    "react",
+    "nextjs",
+    "payments",
+    "databases",
+    "auth",
+    "code-review",
+    "personal-toolkit"
+  ]
+}
