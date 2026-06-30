@@ -45,7 +45,7 @@ Cài dưới dạng **plugin** (KHÔNG copy thẳng vào `~/.claude`) -> cô l�
 ## Cài (mỗi máy 1 lần)
 
 ```
-/plugin marketplace add ces-global/ces-toolkit
+/plugin marketplace add vuhai2002/ces-toolkit
 /plugin install ces-toolkit@ces-toolkit
 ```
 

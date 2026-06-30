@@ -2,10 +2,10 @@
   "name": "ces-toolkit",
   "id": "ces-toolkit",
   "owner": {
-    "name": "ces-global"
+    "name": "vuhai2002"
   },
   "metadata": {
-    "description": "CES company Claude Code toolkit - curated skills and subagents, adapted to run standalone.",
+    "description": "CES Global Claude Code toolkit - curated skills and subagents, adapted to run standalone.",
     "version": "0.3.0"
   },
   "plugins": [
@@ -15,7 +15,7 @@
       "description": "Curated coding skills + production-grade subagents (reviewer, simplifier, debugger, brainstormer, implementer).",
       "version": "0.3.0",
       "author": {
-        "name": "ces-global"
+        "name": "CES Global"
       },
       "keywords": [
         "skills",
